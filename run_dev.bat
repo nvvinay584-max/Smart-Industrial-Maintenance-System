@@ -1,0 +1,6 @@
+@echo off
+title TorqCMMS Dev Launcher
+echo Starting TorqCMMS backend (Django REST API) on http://127.0.0.1:8000 ...
+start "TorqCMMS Backend" cmd /k "cd /d %~dp0backend && %~dp0venv\Scripts\python.exe manage.py runserver 127.0.0.1:8000"
+echo Starting TorqCMMS frontend (React Vite) on http://localhost:5173 ...
+start "TorqCMMS Frontend" cmd /k "cd /d %~dp0frontend && npm run dev"
